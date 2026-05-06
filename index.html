@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Landing page moderne premium : Services, À propos, Galerie et Contact."
+    />
+
+    <!-- Fonts (Google Fonts) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=McLaren&family=Roboto+Condensed:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles.css" />
+    <title>Landing Premium — Portfolio</title>
+  </head>
+
+  <body>
+    <!-- Accessibility: skip navigation -->
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+    <!-- Header (sticky + style change on scroll) -->
+    <header class="header" data-header>
+      <div class="container header__inner">
+        <a class="brand" href="#accueil" aria-label="Accueil">
+          <span class="brand__dot" aria-hidden="true"></span>
+          <span class="brand__text">Portfolio</span>
+        </a>
+
+        <!-- Burger (mobile) -->
+        <button
+          class="burger"
+          type="button"
+          aria-label="Ouvrir le menu"
+          aria-controls="nav"
+          aria-expanded="false"
+          data-burger
+        >
+          <span class="burger__lines" aria-hidden="true"></span>
+        </button>
+
+        <nav class="nav" id="nav" data-nav>
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="#accueil">Accueil</a></li>
+            <li class="nav__item"><a class="nav__link" href="#services">Services</a></li>
+            <li class="nav__item"><a class="nav__link" href="#apropos">À propos</a></li>
+            <li class="nav__item"><a class="nav__link" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenu">
+      <!-- Hero -->
+      <section class="hero" id="accueil" aria-label="Accueil">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="container hero__inner">
+          <div class="hero__content reveal">
+            <p class="eyebrow">Landing premium • Moderne • Minimaliste</p>
+            <h1 class="h1">Un site élégant, rapide et responsive.</h1>
+            <p class="lead">
+              Une base HTML/CSS/JS propre, avec animations légères, navigation fluide
+              et une identité visuelle “startup”.
+            </p>
+
+            <div class="hero__actions">
+              <a class="btn btn--primary btn--cta" href="#contact">Démarrer</a>
+              <a class="btn btn--ghost" href="#galerie">Voir le portfolio</a>
+            </div>
+
+            <ul class="bullets" aria-label="Atouts">
+              <li class="bullets__item">Header sticky + burger mobile</li>
+              <li class="bullets__item">Animations fade/slide au scroll</li>
+              <li class="bullets__item">Design premium avec accent #FEBD81</li>
+            </ul>
+          </div>
+
+          <div class="hero__media reveal reveal--delay">
+            <figure class="mock">
+              <img
+                src="./Asset/PC.png"
+                alt="Maquette (PC.png) illustrant l’interface"
+                loading="eager"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section class="section" id="services">
+        <div class="container">
+          <header class="section__header reveal">
+            <h2 class="h2">Services</h2>
+            <p class="section__subtitle">Une structure simple, optimisée et facile à personnaliser.</p>
+          </header>
+
+          <div class="cards">
+            <article class="card reveal">
+              <div class="card__icon" aria-hidden="true">
+                <img src="./Asset/Stars.png" alt="" loading="lazy" decoding="async" />
+              </div>
+              <h3 class="h3">Identité premium</h3>
+              <p class="card__text">
+                Typo soignée, contraste maîtrisé, et accent <span class="accent">#FEBD81</span>.
+              </p>
+            </article>
+
+            <article class="card reveal reveal--delay">
+              <div class="card__icon" aria-hidden="true">
+                <img src="./Asset/12%203.png" alt="" loading="lazy" decoding="async" />
+              </div>
+              <h3 class="h3">Responsive</h3>
+              <p class="card__text">Grilles fluides, contenus lisibles et navigation tactile.</p>
+            </article>
+
+            <article class="card reveal reveal--delay2">
+              <div class="card__icon" aria-hidden="true">
+                <img src="./Asset/3%202.png" alt="" loading="lazy" decoding="async" />
+              </div>
+              <h3 class="h3">UX & micro-interactions</h3>
+              <p class="card__text">Hover subtils, scroll doux, et animations non intrusives.</p>
+            </article>
+
+            <article class="card reveal reveal--delay3">
+              <div class="card__icon" aria-hidden="true">
+                <img
+                  src="./Asset/Gemini_Generated_Image_8256my8256my8256%201.png"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <h3 class="h3">Code clean</h3>
+              <p class="card__text">HTML/CSS/JS séparés, classes BEM, et JS minimal.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="section section--alt" id="apropos">
+        <div class="container">
+          <div class="split">
+            <div class="split__content reveal">
+              <h2 class="h2">À propos</h2>
+              <p class="lead">
+                Un template “landing startup” prêt à l’emploi, optimisé desktop et mobile.
+              </p>
+              <p>
+                Le header change de style au scroll, les sections apparaissent au fur et à mesure,
+                et le formulaire offre un retour utilisateur immédiat.
+              </p>
+
+              <ul class="check" aria-label="Points clés">
+                <li class="check__item">Performance et lisibilité</li>
+                <li class="check__item">Composants simples et réutilisables</li>
+                <li class="check__item">Accessibilité de base (focus, skip link)</li>
+              </ul>
+
+              <a class="btn btn--primary" href="#contact">Parlons de votre projet</a>
+            </div>
+
+            <div class="split__media reveal reveal--delay">
+              <figure class="frame">
+                <img
+                  src="./Asset/Gemini_Generated_Image_8256my8256my8256%201.png"
+                  alt="Illustration moderne"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery -->
+      <section class="section" id="galerie">
+        <div class="container">
+          <header class="section__header reveal">
+            <h2 class="h2">Galerie / Portfolio</h2>
+            <p class="section__subtitle">Grille responsive avec effet hover.</p>
+          </header>
+
+          <div class="gallery">
+            <a class="gallery__item reveal" href="./Asset/PC.png">
+              <img src="./Asset/PC.png" alt="Projet 01 — maquette" loading="lazy" decoding="async" />
+              <span class="gallery__overlay"><span class="gallery__label">Projet 01</span></span>
+            </a>
+            <a class="gallery__item reveal reveal--delay" href="./Asset/12%203.png">
+              <img src="./Asset/12%203.png" alt="Projet 02" loading="lazy" decoding="async" />
+              <span class="gallery__overlay"><span class="gallery__label">Projet 02</span></span>
+            </a>
+            <a class="gallery__item reveal reveal--delay2" href="./Asset/3%202.png">
+              <img src="./Asset/3%202.png" alt="Projet 03" loading="lazy" decoding="async" />
+              <span class="gallery__overlay"><span class="gallery__label">Projet 03</span></span>
+            </a>
+            <a
+              class="gallery__item reveal reveal--delay3"
+              href="./Asset/Gemini_Generated_Image_8256my8256my8256%201.png"
+            >
+              <img
+                src="./Asset/Gemini_Generated_Image_8256my8256my8256%201.png"
+                alt="Projet 04"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="gallery__overlay"><span class="gallery__label">Projet 04</span></span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="section section--alt" id="contact">
+        <div class="container">
+          <div class="contact">
+            <div class="contact__copy reveal">
+              <h2 class="h2">Contact</h2>
+              <p class="lead">Dites-moi ce que vous voulez construire. Je reviens vers vous rapidement.</p>
+              <p class="muted">
+                Démo front-only : le formulaire valide les champs et affiche une confirmation.
+              </p>
+            </div>
+
+            <form class="form reveal reveal--delay" data-form>
+              <div class="form__row">
+                <label class="form__label" for="name">Nom</label>
+                <input
+                  class="form__input"
+                  id="name"
+                  name="name"
+                  type="text"
+                  autocomplete="name"
+                  required
+                  placeholder="Votre nom"
+                />
+              </div>
+
+              <div class="form__row">
+                <label class="form__label" for="email">Email</label>
+                <input
+                  class="form__input"
+                  id="email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  required
+                  placeholder="vous@exemple.com"
+                />
+              </div>
+
+              <div class="form__row">
+                <label class="form__label" for="message">Message</label>
+                <textarea
+                  class="form__input form__input--textarea"
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required
+                  placeholder="Votre besoin en quelques lignes…"
+                ></textarea>
+              </div>
+
+              <div class="form__actions">
+                <button class="btn btn--primary" type="submit">Envoyer</button>
+                <p class="form__status" role="status" aria-live="polite" data-status></p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__brand">
+          <span class="brand__dot" aria-hidden="true"></span>
+          <span class="footer__title">Portfolio</span>
+        </div>
+        <div class="footer__links">
+          <a href="#services">Services</a>
+          <a href="#apropos">À propos</a>
+          <a href="#galerie">Galerie</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer__copy">© <span data-year></span> — Tous droits réservés</div>
+      </div>
+    </footer>
+
+    <!-- Mobile backdrop -->
+    <div class="backdrop" data-backdrop hidden></div>
+
+    <script src="./main.js" defer></script>
+  </body>
+</html>
