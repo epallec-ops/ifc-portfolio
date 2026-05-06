@@ -47,8 +47,8 @@
         <nav class="nav" id="nav" data-nav>
           <ul class="nav__list">
             <li class="nav__item"><a class="nav__link" href="#accueil">Accueil</a></li>
-            <li class="nav__item"><a class="nav__link" href="#services">Services</a></li>
-            <li class="nav__item"><a class="nav__link" href="#apropos">À propos</a></li>
+            <li class="nav__item"><a class="nav__link" href="#portfolio">Portfolio</a></li>
+            <li class="nav__item"><a class="nav__link" href="#experience">Expérience</a></li>
             <li class="nav__item"><a class="nav__link" href="#contact">Contact</a></li>
           </ul>
         </nav>
@@ -56,35 +56,35 @@
     </header>
 
     <main id="contenu">
-      <!-- Hero -->
-      <section class="hero" id="accueil" aria-label="Accueil">
+      <!-- Bandeau / Hero -->
+      <section class="hero" id="accueil" aria-label="Bandeau">
         <div class="hero__bg" aria-hidden="true"></div>
         <div class="container hero__inner">
           <div class="hero__content reveal">
-            <p class="eyebrow">Landing premium • Moderne • Minimaliste</p>
-            <h1 class="h1">Un site élégant, rapide et responsive.</h1>
+            <p class="eyebrow">Portfolio • Création • Communication</p>
+            <h1 class="h1">Portfolio</h1>
+            <p class="hero__name">Cécile Epalle</p>
             <p class="lead">
-              Une base HTML/CSS/JS propre, avec animations légères, navigation fluide
-              et une identité visuelle “startup”.
+              Un univers moderne, minimaliste et élégant, pensé pour mettre en avant
+              mes réalisations, mon pitch et mon expérience.
             </p>
 
             <div class="hero__actions">
-              <a class="btn btn--primary btn--cta" href="#contact">Démarrer</a>
-              <a class="btn btn--ghost" href="#galerie">Voir le portfolio</a>
+              <a class="btn btn--primary btn--cta" href="#contact">Me contacter</a>
+              <a class="btn btn--ghost" href="#portfolio">Voir le portfolio</a>
             </div>
 
             <ul class="bullets" aria-label="Atouts">
-              <li class="bullets__item">Header sticky + burger mobile</li>
-              <li class="bullets__item">Animations fade/slide au scroll</li>
-              <li class="bullets__item">Design premium avec accent #FEBD81</li>
+              <li class="bullets__item">Design premium, responsive et rapide</li>
+              <li class="bullets__item">Animations discrètes au scroll</li>
             </ul>
           </div>
 
           <div class="hero__media reveal reveal--delay">
             <figure class="mock">
               <img
-                src="./Asset/PC.png"
-                alt="Maquette (PC.png) illustrant l’interface"
+                src="./Asset/3%202.png"
+                alt="Photo de présentation"
                 loading="eager"
               />
             </figure>
@@ -92,113 +92,76 @@
         </div>
       </section>
 
-      <!-- Services -->
-      <section class="section" id="services">
+      <!-- Pitch -->
+      <section class="section section--alt" id="pitch">
         <div class="container">
-          <header class="section__header reveal">
-            <h2 class="h2">Services</h2>
-            <p class="section__subtitle">Une structure simple, optimisée et facile à personnaliser.</p>
-          </header>
-
-          <div class="cards">
-            <article class="card reveal">
-              <div class="card__icon" aria-hidden="true">
-                <img src="./Asset/Stars.png" alt="" loading="lazy" decoding="async" />
-              </div>
-              <h3 class="h3">Identité premium</h3>
-              <p class="card__text">
-                Typo soignée, contraste maîtrisé, et accent <span class="accent">#FEBD81</span>.
+          <div class="pitch">
+            <header class="section__header reveal">
+              <h2 class="h2">Le Pitch</h2>
+              <p class="section__subtitle">
+                Je conçois des visuels et supports clairs, cohérents et premium, pour raconter
+                votre message avec justesse.
               </p>
-            </article>
+            </header>
 
-            <article class="card reveal reveal--delay">
-              <div class="card__icon" aria-hidden="true">
-                <img src="./Asset/12%203.png" alt="" loading="lazy" decoding="async" />
-              </div>
-              <h3 class="h3">Responsive</h3>
-              <p class="card__text">Grilles fluides, contenus lisibles et navigation tactile.</p>
-            </article>
+            <div class="cards cards--pitch">
+              <article class="card reveal">
+                <div class="card__icon" aria-hidden="true">
+                  <img src="./Asset/Stars.png" alt="" loading="lazy" decoding="async" />
+                </div>
+                <h3 class="h3">Clarté</h3>
+                <p class="card__text">Un message lisible, une hiérarchie forte, un rendu pro.</p>
+              </article>
 
-            <article class="card reveal reveal--delay2">
-              <div class="card__icon" aria-hidden="true">
-                <img src="./Asset/3%202.png" alt="" loading="lazy" decoding="async" />
-              </div>
-              <h3 class="h3">UX & micro-interactions</h3>
-              <p class="card__text">Hover subtils, scroll doux, et animations non intrusives.</p>
-            </article>
+              <article class="card reveal reveal--delay">
+                <div class="card__icon" aria-hidden="true">
+                  <img src="./Asset/12%203.png" alt="" loading="lazy" decoding="async" />
+                </div>
+                <h3 class="h3">Cohérence</h3>
+                <p class="card__text">Une identité homogène sur tous vos supports.</p>
+              </article>
 
-            <article class="card reveal reveal--delay3">
-              <div class="card__icon" aria-hidden="true">
-                <img
-                  src="./Asset/Gemini_Generated_Image_8256my8256my8256%201.png"
-                  alt=""
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <h3 class="h3">Code clean</h3>
-              <p class="card__text">HTML/CSS/JS séparés, classes BEM, et JS minimal.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- About -->
-      <section class="section section--alt" id="apropos">
-        <div class="container">
-          <div class="split">
-            <div class="split__content reveal">
-              <h2 class="h2">À propos</h2>
-              <p class="lead">
-                Un template “landing startup” prêt à l’emploi, optimisé desktop et mobile.
-              </p>
-              <p>
-                Le header change de style au scroll, les sections apparaissent au fur et à mesure,
-                et le formulaire offre un retour utilisateur immédiat.
-              </p>
-
-              <ul class="check" aria-label="Points clés">
-                <li class="check__item">Performance et lisibilité</li>
-                <li class="check__item">Composants simples et réutilisables</li>
-                <li class="check__item">Accessibilité de base (focus, skip link)</li>
-              </ul>
-
-              <a class="btn btn--primary" href="#contact">Parlons de votre projet</a>
-            </div>
-
-            <div class="split__media reveal reveal--delay">
-              <figure class="frame">
-                <img
-                  src="./Asset/Gemini_Generated_Image_8256my8256my8256%201.png"
-                  alt="Illustration moderne"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </figure>
+              <article class="card reveal reveal--delay2">
+                <div class="card__icon" aria-hidden="true">
+                  <img src="./Asset/3%202.png" alt="" loading="lazy" decoding="async" />
+                </div>
+                <h3 class="h3">Impact</h3>
+                <p class="card__text">Des visuels qui attirent l’œil et renforcent la confiance.</p>
+              </article>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- Gallery -->
-      <section class="section" id="galerie">
+      <!-- Exemples / Produits -->
+      <section class="section" id="portfolio">
         <div class="container">
           <header class="section__header reveal">
-            <h2 class="h2">Galerie / Portfolio</h2>
-            <p class="section__subtitle">Grille responsive avec effet hover.</p>
+            <h2 class="h2">Exemples de produits</h2>
+            <p class="section__subtitle">
+              Quelques réalisations sélectionnées (survolez pour voir l’effet).
+            </p>
           </header>
 
           <div class="gallery">
-            <a class="gallery__item reveal" href="./Asset/PC.png">
-              <img src="./Asset/PC.png" alt="Projet 01 — maquette" loading="lazy" decoding="async" />
+            <a
+              class="gallery__item reveal"
+              href="./Asset/Gemini_Generated_Image_8256my8256my8256%201.png"
+            >
+              <img
+                src="./Asset/Gemini_Generated_Image_8256my8256my8256%201.png"
+                alt="Réalisation 01"
+                loading="lazy"
+                decoding="async"
+              />
               <span class="gallery__overlay"><span class="gallery__label">Projet 01</span></span>
             </a>
             <a class="gallery__item reveal reveal--delay" href="./Asset/12%203.png">
-              <img src="./Asset/12%203.png" alt="Projet 02" loading="lazy" decoding="async" />
+              <img src="./Asset/12%203.png" alt="Réalisation 02" loading="lazy" decoding="async" />
               <span class="gallery__overlay"><span class="gallery__label">Projet 02</span></span>
             </a>
             <a class="gallery__item reveal reveal--delay2" href="./Asset/3%202.png">
-              <img src="./Asset/3%202.png" alt="Projet 03" loading="lazy" decoding="async" />
+              <img src="./Asset/3%202.png" alt="Réalisation 03" loading="lazy" decoding="async" />
               <span class="gallery__overlay"><span class="gallery__label">Projet 03</span></span>
             </a>
             <a
@@ -207,12 +170,52 @@
             >
               <img
                 src="./Asset/Gemini_Generated_Image_8256my8256my8256%201.png"
-                alt="Projet 04"
+                alt="Réalisation 04"
                 loading="lazy"
                 decoding="async"
               />
               <span class="gallery__overlay"><span class="gallery__label">Projet 04</span></span>
             </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Expérience -->
+      <section class="section section--alt" id="experience">
+        <div class="container">
+          <header class="section__header reveal">
+            <h2 class="h2">Expérience</h2>
+            <p class="section__subtitle">Une chronologie simple, claire et lisible.</p>
+          </header>
+
+          <div class="timeline">
+            <article class="timeline__item reveal">
+              <div class="timeline__dot" aria-hidden="true"></div>
+              <div class="timeline__content">
+                <h3 class="h3">2025 — Projet / Mission</h3>
+                <p class="muted">
+                  Communication visuelle, supports print/digital, mise en page et cohérence graphique.
+                </p>
+              </div>
+            </article>
+
+            <article class="timeline__item reveal reveal--delay">
+              <div class="timeline__dot" aria-hidden="true"></div>
+              <div class="timeline__content">
+                <h3 class="h3">2024 — Expérience</h3>
+                <p class="muted">
+                  Création de visuels, déclinaisons, préparation pour impression et livrables web.
+                </p>
+              </div>
+            </article>
+
+            <article class="timeline__item reveal reveal--delay2">
+              <div class="timeline__dot" aria-hidden="true"></div>
+              <div class="timeline__content">
+                <h3 class="h3">2023 — Formation / Projets</h3>
+                <p class="muted">Branding, typographie, grilles, et approche mobile-first.</p>
+              </div>
+            </article>
           </div>
         </div>
       </section>
@@ -286,9 +289,9 @@
           <span class="footer__title">Portfolio</span>
         </div>
         <div class="footer__links">
-          <a href="#services">Services</a>
-          <a href="#apropos">À propos</a>
-          <a href="#galerie">Galerie</a>
+          <a href="#accueil">Accueil</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#experience">Expérience</a>
           <a href="#contact">Contact</a>
         </div>
         <div class="footer__copy">© <span data-year></span> — Tous droits réservés</div>
